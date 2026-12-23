@@ -2607,3 +2607,402 @@ body,
         flex: 0 0 100% !important;
     }
 }
+
+/* =========================================
+   MOBILE READABILITY & TOUCH IMPROVEMENTS
+   بهینه‌سازی خوانایی و دکمه‌ها در موبایل
+========================================= */
+
+@media (max-width: 650px) {
+
+  /* اندازه و خوانایی کلی */
+  body {
+    font-size: 15px;
+    line-height: 2.1;
+  }
+
+  p {
+    line-height: 2.2;
+  }
+
+  /* فاصله بخش‌های مختلف */
+  .section {
+    padding: 65px 5% !important;
+  }
+
+  .section-heading {
+    margin-bottom: 40px;
+  }
+
+  .section-heading h2,
+  .lessons-intro h2,
+  .album-heading h2,
+  .letter-section h2,
+  .soundtrack h2,
+  .future h2 {
+    font-size: 27px !important;
+    line-height: 1.9 !important;
+  }
+
+  .section-heading p,
+  .soundtrack > p,
+  .future > p {
+    font-size: 14px !important;
+  }
+
+  .eyebrow {
+    font-size: 11px !important;
+    letter-spacing: 1.5px;
+  }
+
+  /* صفحه اول */
+  .hero-dad {
+    padding: 22px 6% 30px;
+  }
+
+  .hero-text h1 {
+    font-size: 39px !important;
+    line-height: 1.8 !important;
+  }
+
+  .hero-lead {
+    font-size: 15px !important;
+    line-height: 2.4 !important;
+  }
+
+  .hero-quote {
+    padding: 16px !important;
+  }
+
+  .hero-quote p {
+    font-size: 14px !important;
+    line-height: 2.2 !important;
+  }
+
+  .hero-discover {
+    min-height: 50px;
+    padding: 14px 22px !important;
+    font-size: 14px !important;
+  }
+
+  .hero-signature {
+    font-size: 13px !important;
+  }
+
+  .hero-nav {
+    font-size: 10px;
+  }
+
+  /* عکس اصلی */
+  .hero-picture-area {
+    min-height: 370px;
+  }
+
+  .hero-photo-frame {
+    width: min(78%, 300px);
+  }
+
+  .hero-photo-frame img {
+    height: 290px;
+  }
+
+  .hero-floating-note {
+    font-size: 12px !important;
+    padding: 11px 13px;
+  }
+
+  /* خاطرات */
+  .memory-road {
+    padding: 0 2px;
+  }
+
+  .memory-road .memory {
+    gap: 16px !important;
+    margin-bottom: 55px !important;
+  }
+
+  .memory-road .memory-photo {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 0 0 100% !important;
+  }
+
+  .memory-road .memory-photo img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 420px !important;
+  }
+
+  .memory-road .memory-text {
+    width: 100% !important;
+    flex: 0 0 100% !important;
+    padding: 5px 8px !important;
+  }
+
+  .memory-road .memory-text h3 {
+    font-size: 19px !important;
+    line-height: 2 !important;
+  }
+
+  .memory-road .memory-text p {
+    font-size: 14px !important;
+    line-height: 2.4 !important;
+  }
+
+  .memory-road .memory-text span {
+    font-size: 11px !important;
+  }
+
+  /* کارت‌های درس‌هایی که یاد گرفتم */
+  .lessons-new {
+    padding: 55px 5% !important;
+  }
+
+  .lessons-intro {
+    margin-bottom: 35px;
+  }
+
+  .lessons-intro p {
+    font-size: 14px !important;
+    line-height: 2.4 !important;
+  }
+
+  .lesson-grid-new {
+    gap: 15px !important;
+  }
+
+  .lesson-grid-new .lesson-card {
+    padding: 23px 19px !important;
+    min-height: auto !important;
+  }
+
+  .lesson-number {
+    font-size: 11px !important;
+  }
+
+  .lesson-symbol {
+    width: 52px;
+    height: 52px;
+    font-size: 26px !important;
+  }
+
+  .lesson-grid-new .lesson-card h3 {
+    font-size: 17px !important;
+    line-height: 2 !important;
+  }
+
+  .lesson-grid-new .lesson-card p {
+    font-size: 14px !important;
+    line-height: 2.4 !important;
+    text-align: right !important;
+  }
+
+  .lessons-ending {
+    padding: 27px 17px !important;
+    margin-top: 40px !important;
+  }
+
+  .lessons-ending h3 {
+    font-size: 23px !important;
+    line-height: 2 !important;
+  }
+
+  .lessons-ending p {
+    font-size: 14px !important;
+    line-height: 2.3 !important;
+  }
+
+  /* نامه */
+  .letter-paper {
+    padding: 25px 20px !important;
+  }
+
+  .letter-paper h2 {
+    font-size: 24px !important;
+    line-height: 1.9 !important;
+  }
+
+  .letter-paper p {
+    font-size: 15px !important;
+    line-height: 2.5 !important;
+  }
+
+  .letter-sign {
+    font-size: 14px !important;
+  }
+
+  .letter-sign strong {
+    font-size: 23px !important;
+  }
+
+  /* آلبوم عکس */
+  .album-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+  }
+
+  .album-item {
+    padding: 6px !important;
+  }
+
+  .album-item span {
+    font-size: 12px !important;
+    padding: 18px 7px 7px !important;
+  }
+
+  .album-end {
+    font-size: 16px !important;
+  }
+
+  /* موسیقی */
+  .song-card {
+    padding: 19px 15px !important;
+    gap: 12px !important;
+  }
+
+  .song-icon {
+    font-size: 29px !important;
+  }
+
+  .song-info h3 {
+    font-size: 16px !important;
+  }
+
+  .song-info p {
+    font-size: 13px !important;
+    line-height: 2 !important;
+  }
+
+  .song-card audio {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 48px !important;
+    margin-top: 8px;
+  }
+
+  /* بخش سرگرمی */
+  .fun-zone > p {
+    font-size: 14px !important;
+    line-height: 2.3 !important;
+  }
+
+  .fun-buttons {
+    gap: 16px !important;
+  }
+
+  .fun-card {
+    padding: 25px 19px !important;
+  }
+
+  .fun-icon {
+    font-size: 43px !important;
+  }
+
+  .fun-card h3 {
+    font-size: 18px !important;
+  }
+
+  .fun-card p {
+    font-size: 14px !important;
+    line-height: 2.2 !important;
+  }
+
+  /* دکمه‌ها: راحت‌تر برای لمس */
+  .fun-button,
+  .hero-primary,
+  .hero-discover,
+  .scroll-link,
+  .surprise-button {
+    min-height: 48px !important;
+    font-size: 14px !important;
+    padding: 12px 20px !important;
+  }
+
+  .fun-button {
+    min-width: 135px;
+  }
+
+  .fun-feedback {
+    font-size: 13px !important;
+    line-height: 2 !important;
+  }
+
+  /* شمارنده */
+  .love-counter {
+    padding: 15px 18px !important;
+    gap: 10px !important;
+    font-size: 13px !important;
+  }
+
+  .love-counter strong {
+    font-size: 22px !important;
+  }
+
+  /* دکمه سورپرایز */
+  .surprise-button {
+    bottom: 85px !important;
+    left: 12px !important;
+    padding: 12px 16px !important;
+  }
+
+  /* نوار پخش موسیقی */
+  .music-dock {
+    min-height: 50px;
+    padding: 11px 13px !important;
+    font-size: 12px !important;
+  }
+
+  .music-dock a {
+    font-size: 12px !important;
+    padding: 8px 4px;
+  }
+
+  /* پایان سایت */
+  .final-section {
+    padding: 65px 6% 90px !important;
+  }
+
+  .final-section h2 {
+    font-size: 39px !important;
+    line-height: 1.8 !important;
+  }
+
+  .final-section > p:not(.eyebrow) {
+    font-size: 14px !important;
+    line-height: 2.3 !important;
+  }
+
+  .final-sign {
+    font-size: 14px !important;
+  }
+
+  .final-sign strong {
+    font-size: 24px !important;
+  }
+
+  .final-section small {
+    font-size: 12px !important;
+    line-height: 2 !important;
+  }
+
+  .credits {
+    font-size: 10px !important;
+  }
+
+  /* دکمه‌ها و لینک‌های قابل لمس */
+  a,
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button {
+    touch-action: manipulation;
+  }
+
+  /* جلوگیری از کوچک شدن نوشته‌های فرم و کنترل‌ها */
+  input,
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+}
