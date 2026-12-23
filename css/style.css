@@ -3006,3 +3006,509 @@ body,
     font-size: 16px !important;
   }
 }
+
+/* ==========================================
+   FINAL MOBILE REDESIGN
+   Bigger text, photos, buttons and spacing
+   ========================================== */
+
+@media screen and (max-width: 750px) {
+
+  /* تنظیم کلی صفحه */
+  html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    font-size: 16px;
+    line-height: 2;
+    overflow-x: hidden;
+  }
+
+  /* فاصله استاندارد بخش‌ها */
+  .section {
+    padding: 65px 5% !important;
+  }
+
+  /* عنوان تمام بخش‌ها */
+  .section-heading h2,
+  .album-heading h2,
+  .soundtrack h2,
+  .future h2,
+  .lessons-intro h2 {
+    font-size: 29px !important;
+    line-height: 1.9 !important;
+  }
+
+  .section-heading p,
+  .album-heading p,
+  .soundtrack > p,
+  .future > p {
+    font-size: 16px !important;
+    line-height: 2.2 !important;
+  }
+
+  /* ================= HERO ================= */
+
+  .hero-dad {
+    min-height: auto !important;
+    padding: 25px 5% 35px !important;
+  }
+
+  .hero-nav {
+    font-size: 12px !important;
+  }
+
+  .hero-logo {
+    font-size: 25px !important;
+  }
+
+  .hero-content {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 25px !important;
+    margin: 30px auto !important;
+  }
+
+  .hero-picture-area {
+    width: 100% !important;
+    min-height: 420px !important;
+  }
+
+  .hero-photo-frame {
+    width: min(85%, 350px) !important;
+    padding: 12px !important;
+  }
+
+  .hero-photo-frame img {
+    height: 340px !important;
+    max-height: none !important;
+    object-fit: contain !important;
+  }
+
+  .photo-caption {
+    padding: 15px 8px !important;
+  }
+
+  .photo-caption span {
+    font-size: 11px !important;
+  }
+
+  .photo-caption strong {
+    font-size: 22px !important;
+  }
+
+  .hero-floating-note {
+    font-size: 13px !important;
+    padding: 13px 15px !important;
+  }
+
+  .hero-text {
+    width: 100% !important;
+  }
+
+  .hero-kicker {
+    font-size: 13px !important;
+  }
+
+  .hero-text h1 {
+    font-size: clamp(35px, 9vw, 46px) !important;
+    line-height: 1.9 !important;
+  }
+
+  .hero-lead {
+    font-size: 16px !important;
+    line-height: 2.5 !important;
+    margin-top: 20px !important;
+  }
+
+  .hero-quote {
+    padding: 18px !important;
+    gap: 12px !important;
+  }
+
+  .hero-quote p {
+    font-size: 15px !important;
+    line-height: 2.3 !important;
+  }
+
+  .quote-mark {
+    font-size: 38px !important;
+  }
+
+  .hero-discover {
+    padding: 16px 24px !important;
+    font-size: 15px !important;
+    min-height: 52px !important;
+  }
+
+  .hero-signature {
+    font-size: 14px !important;
+  }
+
+  .hero-footer {
+    font-size: 10px !important;
+  }
+
+  /* ================= MEMORIES ================= */
+
+  .memory-road {
+    max-width: 100% !important;
+    margin: 35px auto !important;
+  }
+
+  .memory-road .memory {
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 18px !important;
+    margin: 0 auto 55px !important;
+    padding: 0 0 0 0 !important;
+  }
+
+  .memory-road .memory-photo {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 0 0 100% !important;
+    padding: 9px !important;
+  }
+
+  .memory-road .memory-photo img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 520px !important;
+    object-fit: contain !important;
+  }
+
+  .memory-road .memory-text {
+    width: 100% !important;
+    padding: 5px 8px !important;
+  }
+
+  .memory-road .memory-text span {
+    font-size: 13px !important;
+  }
+
+  .memory-road .memory-text h3 {
+    font-size: 21px !important;
+    line-height: 2 !important;
+    margin: 10px 0 !important;
+  }
+
+  .memory-road .memory-text p {
+    font-size: 16px !important;
+    line-height: 2.5 !important;
+    text-align: justify !important;
+  }
+
+  .memory::after {
+    font-size: 25px !important;
+  }
+
+  /* ================= LESSONS ================= */
+
+  .lessons-new {
+    margin: 12px 5px !important;
+    padding: 55px 5% !important;
+  }
+
+  .lessons-intro {
+    margin-bottom: 35px !important;
+  }
+
+  .lessons-intro p {
+    font-size: 16px !important;
+    line-height: 2.5 !important;
+  }
+
+  .lesson-grid-new {
+    grid-template-columns: 1fr !important;
+    gap: 18px !important;
+  }
+
+  .lesson-grid-new .lesson-card {
+    padding: 25px 22px !important;
+    min-height: auto !important;
+  }
+
+  .lesson-number {
+    font-size: 12px !important;
+  }
+
+  .lesson-symbol {
+    width: 55px !important;
+    height: 55px !important;
+    font-size: 28px !important;
+  }
+
+  .lesson-grid-new .lesson-card h3 {
+    font-size: 20px !important;
+    line-height: 2 !important;
+  }
+
+  .lesson-grid-new .lesson-card p {
+    font-size: 16px !important;
+    line-height: 2.5 !important;
+  }
+
+  .lessons-ending {
+    padding: 28px 18px !important;
+    margin-top: 40px !important;
+  }
+
+  .lessons-ending h3 {
+    font-size: 24px !important;
+    line-height: 2 !important;
+  }
+
+  .lessons-ending p {
+    font-size: 16px !important;
+    line-height: 2.4 !important;
+  }
+
+  /* ================= LETTER ================= */
+
+  .letter-paper {
+    padding: 28px 20px !important;
+    margin-top: 25px !important;
+  }
+
+  .letter-paper h2 {
+    font-size: 25px !important;
+    line-height: 1.9 !important;
+  }
+
+  .letter-paper p {
+    font-size: 16px !important;
+    line-height: 2.5 !important;
+    text-align: justify !important;
+  }
+
+  .letter-sign {
+    font-size: 15px !important;
+  }
+
+  .letter-sign strong {
+    font-size: 25px !important;
+  }
+
+  .letter-photo {
+    width: 140px !important;
+    height: 140px !important;
+  }
+
+  /* ================= ALBUM ================= */
+
+  .album-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 13px !important;
+  }
+
+  .album-item {
+    padding: 6px !important;
+  }
+
+  .album-item img {
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+  }
+
+  .album-item span {
+    font-size: 13px !important;
+    padding: 20px 8px 8px !important;
+  }
+
+  .album-end {
+    font-size: 16px !important;
+  }
+
+  /* ================= MUSIC ================= */
+
+  .song-card {
+    padding: 20px 16px !important;
+    gap: 13px !important;
+    border-radius: 16px !important;
+  }
+
+  .song-icon {
+    font-size: 35px !important;
+  }
+
+  .song-info {
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+
+  .song-info h3 {
+    font-size: 19px !important;
+  }
+
+  .song-info p {
+    font-size: 14px !important;
+    line-height: 2 !important;
+  }
+
+  .song-card audio {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 48px !important;
+  }
+
+  /* ================= FUN ZONE ================= */
+
+  .fun-zone > p {
+    font-size: 16px !important;
+    line-height: 2.4 !important;
+  }
+
+  .fun-buttons {
+    grid-template-columns: 1fr !important;
+    gap: 18px !important;
+    max-width: 100% !important;
+  }
+
+  .fun-card {
+    padding: 28px 20px !important;
+  }
+
+  .fun-icon {
+    font-size: 48px !important;
+  }
+
+  .fun-card h3 {
+    font-size: 21px !important;
+  }
+
+  .fun-card p {
+    font-size: 16px !important;
+    line-height: 2.3 !important;
+    min-height: auto !important;
+  }
+
+  .fun-button {
+    min-height: 52px !important;
+    padding: 14px 25px !important;
+    font-size: 16px !important;
+    margin-top: 20px !important;
+  }
+
+  .fun-feedback {
+    font-size: 15px !important;
+    line-height: 2 !important;
+  }
+
+  .love-counter {
+    padding: 17px 22px !important;
+    font-size: 15px !important;
+    line-height: 2 !important;
+  }
+
+  .love-counter strong {
+    font-size: 25px !important;
+  }
+
+  /* ================= FUTURE ================= */
+
+  .future-mark {
+    font-size: 100px !important;
+  }
+
+  .future > p {
+    font-size: 16px !important;
+    line-height: 2.4 !important;
+  }
+
+  /* ================= FINAL ================= */
+
+  .final-section {
+    padding: 65px 6% 115px !important;
+  }
+
+  .final-section h2 {
+    font-size: 42px !important;
+    line-height: 1.7 !important;
+  }
+
+  .final-section > p:not(.eyebrow) {
+    font-size: 16px !important;
+    line-height: 2.3 !important;
+  }
+
+  .final-sign {
+    font-size: 16px !important;
+    line-height: 2.5 !important;
+  }
+
+  .final-sign strong {
+    font-size: 27px !important;
+  }
+
+  .final-section small {
+    font-size: 13px !important;
+    line-height: 2 !important;
+  }
+
+  .credits {
+    font-size: 11px !important;
+  }
+
+  /* ================= BUTTONS ================= */
+
+  .surprise-button {
+    bottom: 88px !important;
+    left: 12px !important;
+    min-height: 48px !important;
+    padding: 12px 19px !important;
+    font-size: 14px !important;
+  }
+
+  .music-dock {
+    bottom: 10px !important;
+    left: 8px !important;
+    right: 8px !important;
+    padding: 13px 15px !important;
+    min-height: 55px !important;
+    font-size: 13px !important;
+    gap: 12px !important;
+  }
+
+  .music-dock > span:first-child {
+    font-size: 24px !important;
+  }
+
+  .music-dock a {
+    font-size: 14px !important;
+  }
+
+  .surprise-toast {
+    width: 90% !important;
+    padding: 28px 22px !important;
+    font-size: 16px !important;
+    line-height: 2.3 !important;
+  }
+
+  .lightbox {
+    padding: 12px !important;
+  }
+
+  .lightbox img {
+    max-width: 96% !important;
+    max-height: 80vh !important;
+  }
+
+  .lightbox-close {
+    font-size: 48px !important;
+  }
+
+  /* همه لینک‌ها و دکمه‌ها راحت‌تر لمس شوند */
+  button,
+  .hero-discover,
+  .hero-primary,
+  .fun-button,
+  .surprise-button {
+    min-height: 48px;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
